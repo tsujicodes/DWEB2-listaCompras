@@ -1,7 +1,7 @@
 Lista de Compras
 
 Dupla: Felipe Theodoro de Paula
-       GUilherme Pontes Franco
+       Guilherme Pontes Franco
 
 Framework utilizado
 
